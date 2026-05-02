@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Morning Bites || Reservation</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>
+    .form4 { 
+      display: flex;
+       flex-direction: column;
+        gap: 6px; }
+  </style>
+</head>
+<body>
+<div class="fullbody">
+
+  <header class="header">
+    <div class="logo">
+      <span onclick="openMenu()" class="btn1"><i class="fa-solid fa-bars"></i></span>
+      <a href="index.html" class="logolink"><img src="images/logo.jpeg" alt="Morning Bites Logo"></a>
+      <div class="header2">
+        <a href="profile.html" class="prof"><i class="fa-solid fa-user"></i></a>
+        <button class="theme"><i class="fa-solid fa-moon"></i></button>
+      </div>
+    </div>
+  </header>
+
+  <nav class="sidebar" id="lay">
+    <div class="nav">
+      <button class="close" id="btn2"><i class="fa-solid fa-xmark"></i></button>
+      <h4>Explore Morning Bites</h4>
+      <ul class="links">
+        <li><a href="index.html"><i class="fa-solid fa-house"></i> Home</a></li>
+        <li><a href="menu.html"><i class="fa-solid fa-utensils"></i> Menu</a></li>
+        <li><a href="reservation.html"><i class="fa-solid fa-calendar-check"></i> Reservation</a></li>
+        <li><a href="delivery.html"><i class="fa-solid fa-motorcycle"></i> Delivery</a></li>
+        <li><a href="about.html"><i class="fa-solid fa-circle-info"></i> About Us</a></li>
+        <li><a href="offers.html"><i class="fa-solid fa-tag"></i> Offers</a></li>
+        <li><a href="gallery.html"><i class="fa-solid fa-images"></i> Gallery</a></li>
+        <li><a href="contact.html"><i class="fa-solid fa-envelope"></i> Contact Us</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <div class="banner">
+    <h1><i class="fa-solid fa-calendar-check"></i> Reservation</h1>
+    <p>Book your table and enjoy a memorable dining experience</p>
+  </div>
+
+  <main>
+    <section class="mu">
+      <h2><i class="fa-solid fa-chair"></i> Book a Table</h2>
+      <form id="reservationForm">
+        <div class="form3">
+          <div class="form4">
+            <label><i class="fa-solid fa-user"></i> FULL NAME</label>
+            <input type="text" placeholder="Enter your full name">
+          </div>
+          <div class="form4">
+            <label><i class="fa-solid fa-calendar"></i> DATE</label>
+            <input type="date">
+          </div>
+          <div class="form4">
+            <label><i class="fa-solid fa-envelope"></i> EMAIL ADDRESS</label>
+            <input type="email" placeholder="Enter your email">
+          </div>
+          <div class="form4">
+            <label><i class="fa-solid fa-clock"></i> TIME</label>
+            <input type="time">
+          </div>
+          <div class="form4">
+            <label><i class="fa-solid fa-phone"></i> PHONE NUMBER</label>
+            <input type="tel" placeholder="Enter your phone number">
+          </div>
+          <div class="form4">
+            <label><i class="fa-solid fa-users"></i> NUMBER OF GUESTS</label>
+            <select>
+              <option>1 Guest</option>
+              <option>2 Guests</option>
+              <option>3 Guests</option>
+              <option>4 Guests</option>
+              <option>5+ Guests</option>
+            </select>
+          </div>
+          <div class="form4 full-width">
+            <label><i class="fa-solid fa-comment"></i> SPECIAL REQUEST (OPTIONAL)</label>
+            <textarea placeholder="Add any special request"></textarea>
+          </div>
+          <div class="form4 full-width">
+            <button type="submit" class="submit-btn"><i class="fa-solid fa-circle-check"></i> Confirm Reservation</button>
+          </div>
+        </div>
+      </form>
+    </section>
+
+    <section class="information">
+      <div class="information2">
+        <h3><i class="fa-solid fa-clock"></i> Opening Hours</h3>
+        <p>Open Daily<br>8:00 AM – 8:00 PM</p>
+      </div>
+      <div class="information2">
+        <h3><i class="fa-solid fa-location-dot"></i> Find Us</h3>
+        <p>123 Gourmet Street<br>Cairo, Egypt</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer"><i class="fa-solid fa-mug-hot"></i> © 2026 Morning Bites - All Rights Reserved</footer>
+</div>
+<script src="script.js"></script>
+</body>
+</html>

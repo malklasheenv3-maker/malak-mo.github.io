@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Morning Bites || Delivery</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>
+   .toast{
+     position: fixed;
+  bottom: 32px;
+  left: 50%;
+  transform: translateX(-50%) translateY(80px);
+  background: #2e7d32;
+  color: white;
+  padding: 13px 32px;
+  border-radius: 40px;
+  font-weight: 600;
+   }
+  </style>
+</head>
+<body>
+<div class="fullbody">
+
+  <header class="header">
+    <div class="logo">
+      <span onclick="openMenu()" class="btn1"><i class="fa-solid fa-bars"></i></span>
+      <a href="index.html" class="logolink"><img src="images/logo.jpeg" alt="Morning Bites Logo"></a>
+      <div class="header2">
+        <a href="profile.html" class="prof" title="My Profile"><i class="fa-solid fa-user"></i></a>
+        <button class="theme"><i class="fa-solid fa-moon"></i></button>
+      </div>
+    </div>
+  </header>
+
+  <nav class="sidebar" id="lay">
+    <div class="nav">
+      <button class="close" id="btn2"><i class="fa-solid fa-xmark"></i></button>
+      <h4>Explore Morning Bites</h4>
+      <ul class="links">
+        <li><a href="index.html"><i class="fa-solid fa-house"></i> Home</a></li>
+        <li><a href="menu.html"><i class="fa-solid fa-utensils"></i> Menu</a></li>
+        <li><a href="reservation.html"><i class="fa-solid fa-calendar-check"></i> Reservation</a></li>
+        <li><a href="delivery.html"><i class="fa-solid fa-motorcycle"></i> Delivery</a></li>
+        <li><a href="about.html"><i class="fa-solid fa-circle-info"></i> About Us</a></li>
+        <li><a href="offers.html"><i class="fa-solid fa-tag"></i> Offers</a></li>
+        <li><a href="gallery.html"><i class="fa-solid fa-images"></i> Gallery</a></li>
+        <li><a href="contact.html"><i class="fa-solid fa-envelope"></i> Contact Us</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <div class="banner">
+    <h1><i class="fa-solid fa-motorcycle" style="color:#c17b3a;"></i> Delivery</h1>
+    <p>Have your breakfast delivered right to your doorstep</p>
+  </div>
+
+  <main>
+    <section class="mu" style="max-width:860px;">
+      <h2><i class="fa-solid fa-address-card"></i> Fill in your Information</h2>
+      <form id="deliveryForm">
+        <div class="form3">
+          <div class="form4">
+            <label><i class="fa-solid fa-user"></i> FIRST NAME</label>
+            <input type="text" id="fname" placeholder="e.g., Ahmed" required>
+          </div>
+          <div class="form4">
+            <label><i class="fa-solid fa-user"></i> LAST NAME</label>
+            <input type="text" id="lname" placeholder="e.g., Mohammed" required>
+          </div>
+          <div class="form4">
+            <label><i class="fa-solid fa-envelope"></i> EMAIL</label>
+            <input type="email" id="del-email" placeholder="e.g., ahmed123@gmail.com" required>
+          </div>
+          <div class="form4">
+            <label><i class="fa-solid fa-phone"></i> PHONE NUMBER</label>
+            <input type="tel" id="del-phone" placeholder="e.g., 01012345678" required>
+          </div>
+          <div class="form4">
+            <label><i class="fa-solid fa-city"></i> GOVERNORATE</label>
+            <select id="govs" required>
+              <option value="alexandria">Alexandria</option>
+              <option value="aswan">Aswan</option>
+              <option value="assiut">Assiut</option>
+              <option value="beheira">Beheira</option>
+              <option value="beni-suef">Beni Suef</option>
+              <option value="cairo" selected>Cairo</option>
+              <option value="dakahlia">Dakahlia</option>
+              <option value="damietta">Damietta</option>
+              <option value="fayoum">Fayoum</option>
+              <option value="gharbia">Gharbia</option>
+              <option value="giza">Giza</option>
+              <option value="ismailia">Ismailia</option>
+              <option value="kafr-el-sheikh">Kafr el-Sheikh</option>
+              <option value="luxor">Luxor</option>
+              <option value="matrouh">Matrouh</option>
+              <option value="minya">Minya</option>
+              <option value="menofia">Menofia</option>
+              <option value="new-valley">New Valley</option>
+              <option value="north-sinai">North Sinai</option>
+              <option value="port-said">Port Said</option>
+              <option value="qualyubia">Qualyubia</option>
+              <option value="qena">Qena</option>
+              <option value="red-sea">Red Sea</option>
+              <option value="al-sharqia">Al-Sharqia</option>
+              <option value="sohag">Sohag</option>
+              <option value="south-sinai">South Sinai</option>
+              <option value="suez">Suez</option>
+            </select>
+          </div>
+          <div class="form4">
+            <label><i class="fa-solid fa-location-dot"></i> ADDRESS</label>
+            <input type="text" id="address" placeholder="e.g., 15 Al-Tahrir Street, Garden City" required>
+          </div>
+          <div class="form4">
+            <label><i class="fa-solid fa-stairs"></i> FLOOR NUMBER</label>
+            <input type="number" id="fnum" placeholder="e.g., 1" min="0" required>
+          </div>
+          <div class="form4">
+            <label><i class="fa-solid fa-door-closed"></i> APARTMENT NUMBER</label>
+            <input type="number" id="apart-num" placeholder="e.g., 5" min="1" required>
+          </div>
+          <div class="form4 full-width">
+            <label><i class="fa-solid fa-tag"></i> ADDRESS LABEL</label>
+            <input type="text" id="address-label" placeholder="e.g., Home or Work" required>
+          </div>
+          <div class="form4 full-width">
+            <label><i class="fa-solid fa-rectangle-list"></i> DELIVERY INSTRUCTIONS (OPTIONAL)</label>
+            <textarea id="delivery-inst" placeholder="Write your instructions..."></textarea>
+          </div>
+          <div class="form4 full-width">
+            <button type="submit" class="submit-btn"><i class="fa-solid fa-circle-check"></i> Save &amp; Confirm</button>
+          </div>
+        </div>
+      </form>
+    </section>
+
+    <section class="information">
+      <div class="information2">
+        <h3><i class="fa-solid fa-clock"></i> Delivery Hours</h3>
+        <p>Daily<br>8:00 AM – 8:00 PM</p>
+      </div>
+      <div class="information2">
+        <h3><i class="fa-solid fa-motorcycle"></i> Delivery Area</h3>
+        <p>All Egyptian<br>Governorates</p>
+      </div>
+      <div class="information2">
+        <h3><i class="fa-solid fa-phone"></i> Order by Phone</h3>
+        <p>Call us at<br>17221</p>
+      </div>
+    </section>
+  </main>
+
+  <div class="toast" id="toast"><i class="fa-solid fa-circle-check"></i> Saved Successfully!</div>
+
+  <footer class="footer"><i class="fa-solid fa-mug-hot"></i> © 2026 Morning Bites - All Rights Reserved</footer>
+</div>
+
+<script src="script.js"></script>
+<script>
+  document.addEventListener('DOMContentLoaded', () => {
+    const deliveryForm = document.getElementById('deliveryForm');
+    if (!deliveryForm) return;
+
+    const saved = JSON.parse(sessionStorage.getItem('mb_delivery') || '{}');
+    if (saved.fname)            document.getElementById('fname').value           = saved.fname;
+    if (saved.lname)            document.getElementById('lname').value           = saved.lname;
+    if (saved.email)            document.getElementById('del-email').value       = saved.email;
+    if (saved.phone)            document.getElementById('del-phone').value       = saved.phone;
+    if (saved.govs)             document.getElementById('govs').value            = saved.govs;
+    if (saved.address)          document.getElementById('address').value         = saved.address;
+    if (saved.fnum)             document.getElementById('fnum').value            = saved.fnum;
+    if (saved['apart-num'])     document.getElementById('apart-num').value       = saved['apart-num'];
+    if (saved['address-label']) document.getElementById('address-label').value  = saved['address-label'];
+    if (saved['delivery-inst']) document.getElementById('delivery-inst').value  = saved['delivery-inst'];
+
+    deliveryForm.addEventListener('submit', function (e) {
+      e.preventDefault();
+      deliveryForm.querySelectorAll('.error').forEach(el => el.remove());
+      deliveryForm.querySelectorAll('input, select, textarea').forEach(el => el.style.borderColor = '');
+
+      const fname        = document.getElementById('fname').value.trim();
+      const lname        = document.getElementById('lname').value.trim();
+      const email        = document.getElementById('del-email').value.trim();
+      const phone        = document.getElementById('del-phone').value.trim();
+      const address      = document.getElementById('address').value.trim();
+      const fnum         = document.getElementById('fnum').value.trim();
+      const apartNum     = document.getElementById('apart-num').value.trim();
+      const addressLabel = document.getElementById('address-label').value.trim();
+      let valid = true;
+
+      function markError(id, msg) {
+        const el = document.getElementById(id);
+        el.style.borderColor = '#e03e3e';
+        const err = document.createElement('span');
+        err.className = 'error';
+        err.textContent = msg;
+        el.parentNode.appendChild(err);
+        valid = false;
+      }
+
+      if (fname.length < 2)                           markError('fname',        'First name must be at least 2 characters.');
+      if (lname.length < 2)                           markError('lname',        'Last name must be at least 2 characters.');
+      if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) markError('del-email',    'Please enter a valid email.');
+      if (!/^[0-9\+\-\s]{7,15}$/.test(phone))        markError('del-phone',    'Phone must be 7–15 digits.');
+      if (address.length < 5)                         markError('address',      'Please enter a valid address.');
+      if (fnum === '')                                 markError('fnum',         'Please enter a floor number.');
+      if (apartNum === '')                             markError('apart-num',    'Please enter an apartment number.');
+      if (addressLabel.length < 2)                    markError('address-label','Please enter an address label.');
+
+      if (!valid) return;
+
+      sessionStorage.setItem('mb_delivery', JSON.stringify({
+        fname, lname, email, phone,
+        govs: document.getElementById('govs').value,
+        address, fnum,
+        'apart-num': apartNum,
+        'address-label': addressLabel,
+        'delivery-inst': document.getElementById('delivery-inst').value.trim()
+      }));
+
+      const toast = document.getElementById('toast');
+      if (toast) { toast.classList.add('show'); setTimeout(() => toast.classList.remove('show'), 3000); }
+    });
+  });
+</script>
+</body>
+</html>

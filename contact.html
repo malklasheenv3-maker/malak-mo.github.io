@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Morning Bites || Contact Us</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>
+    .form3 { 
+      display: grid;
+       grid-template-columns: 1fr 1fr; 
+       gap: 19px; }
+  </style>
+</head>
+<body>
+<div class="fullbody">
+
+  <header class="header">
+    <div class="logo">
+      <span onclick="openMenu()" class="btn1"><i class="fa-solid fa-bars"></i></span>
+      <a href="index.html" class="logolink"><img src="images/logo.jpeg" alt="Morning Bites Logo"></a>
+      <div class="header2">
+        <a href="profile.html" class="prof"><i class="fa-solid fa-user"></i></a>
+        <button class="theme"><i class="fa-solid fa-moon"></i></button>
+      </div>
+    </div>
+  </header>
+
+  <nav class="sidebar" id="lay">
+    <div class="nav">
+      <button class="close" id="btn2"><i class="fa-solid fa-xmark"></i></button>
+      <h4>Explore Morning Bites</h4>
+      <ul class="links">
+        <li><a href="index.html"><i class="fa-solid fa-house"></i> Home</a></li>
+        <li><a href="menu.html"><i class="fa-solid fa-utensils"></i> Menu</a></li>
+        <li><a href="reservation.html"><i class="fa-solid fa-calendar-check"></i> Reservation</a></li>
+        <li><a href="delivery.html"><i class="fa-solid fa-motorcycle"></i> Delivery</a></li>
+        <li><a href="about.html"><i class="fa-solid fa-circle-info"></i> About Us</a></li>
+        <li><a href="offers.html"><i class="fa-solid fa-tag"></i> Offers</a></li>
+        <li><a href="gallery.html"><i class="fa-solid fa-images"></i> Gallery</a></li>
+        <li><a href="contact.html"><i class="fa-solid fa-envelope"></i> Contact Us</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <div class="banner">
+    <h1><i class="fa-solid fa-paper-plane"></i> Contact Us</h1>
+    <p>We would love to hear from you! Send us a message and we'll get back to you shortly.</p>
+  </div>
+
+  <main>
+    <section class="contact">
+      <div class="information3">
+        <h2>Get in Touch</h2>
+        <p class="cc">Have a question, feedback, or special request? We're always happy to help.</p>
+        <div class="card5">
+          <span class="contacticon"><i class="fa-solid fa-envelope"></i></span>
+          <div>
+            <div class="label">Email</div>
+            <div class="value">info.contact.com</div>
+          </div>
+        </div>
+        <div class="card5">
+          <span class="contacticon"><i class="fa-solid fa-phone"></i></span>
+          <div>
+            <div class="label">Phone</div>
+            <div class="value">17221</div>
+          </div>
+        </div>
+        <div class="card5">
+          <span class="contacticon"><i class="fa-solid fa-location-dot"></i></span>
+          <div>
+            <div class="label">Address</div>
+            <div class="value">123 Gourmet Street, Cairo, Egypt</div>
+          </div>
+        </div>
+        <div class="card5">
+          <span class="contacticon"><i class="fa-solid fa-clock"></i></span>
+          <div>
+            <div class="label">Opening Hours</div>
+            <div class="value">Daily · 8:00 AM – 8:00 PM</div>
+          </div>
+        </div>
+        <img class="image2" src="images/contactUs.png" alt="Contact Morning Bites">
+      </div>
+
+      <div class="formm">
+        <h2><i class="fa-solid fa-paper-plane"></i> Send a Message</h2>
+        <form onsubmit="showToast(event)">
+          <div class="form3">
+            <div class="form4">
+              <label><i class="fa-solid fa-user"></i> NAME</label>
+              <input type="text" placeholder="Enter your name">
+            </div>
+            <div class="form4">
+              <label><i class="fa-solid fa-envelope"></i> EMAIL</label>
+              <input type="email" placeholder="Enter your email">
+            </div>
+            <div class="form4 full-width">
+              <label><i class="fa-solid fa-tag"></i> SUBJECT</label>
+              <input type="text" placeholder="What's this about?">
+            </div>
+            <div class="form4 full-width">
+              <label><i class="fa-solid fa-comment-dots"></i> HOW CAN WE HELP YOU</label>
+              <textarea placeholder="Describe your question or request..."></textarea>
+            </div>
+            <div class="form4 full-width">
+              <button type="submit" class="submit-btn"><i class="fa-solid fa-paper-plane"></i> Send Message</button>
+            </div>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <section class="map">
+      <h2 class="title2"><i class="fa-solid fa-map-location-dot"></i> Find Us on the Map</h2>
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3453.7!2d31.2357!3d30.0444!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMzDCsDAyJzM5LjgiTiAzMcKwMTQnMDguNSJF!5e0!3m2!1sen!2seg!4v1234567890"
+        width="100%" height="300" style="border:0; border-radius:20px;" allowfullscreen="" loading="lazy" title="Morning Bites Location">
+      </iframe>
+    </section>
+  </main>
+
+  <div id="toast" class="toast"><i class="fa-solid fa-circle-check"></i> Message Sent Successfully</div>
+
+  <footer class="footer"><i class="fa-solid fa-mug-hot"></i> © 2026 Morning Bites - All Rights Reserved</footer>
+</div>
+<script src="script.js"></script>
+</body>
+</html>

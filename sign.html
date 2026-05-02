@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Morning Bites || Sign Up</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+  <div class="banner2">
+    <h1><i class="fa-solid fa-user-plus"></i> create account</h1>
+    <p>join morning bites — your morning is waiting</p>
+  </div>
+
+  <form class="form" id="signupForm" novalidate>
+    <div class="upload">
+      <div class="view" id="view"><i class="fa-solid fa-user"></i></div>
+      <label class="uploadbtn" for="imgInput">
+        <i class="fa-solid fa-camera"></i> upload photo
+      </label>
+      <input type="file" id="imgInput" accept="image/*" hidden>
+    </div>
+
+    <div class="form2">
+      <div class="formmm">
+        <label><i class="fa-solid fa-user"></i> full name</label>
+        <input type="text" id="fullname" placeholder="Enter your name" required>
+        <span class="error" id="err-name"></span>
+      </div>
+      <div class="formmm">
+        <label><i class="fa-solid fa-envelope"></i> email</label>
+        <input type="email" id="email" placeholder="Enter your email" required>
+        <span class="error" id="err-email"></span>
+      </div>
+      <div class="formmm">
+        <label><i class="fa-solid fa-phone"></i> phone number</label>
+        <input type="tel" id="phone" placeholder="+20 10X XXX XXXX" required>
+        <span class="error" id="err-phone"></span>
+      </div>
+      <div class="formmm">
+        <label><i class="fa-solid fa-key"></i> password</label>
+        <div class="eye">
+          <input type="password" id="password" placeholder="Min 8 characters" minlength="8" required>
+          <button type="button" class="eye2" id="togglePass"><i class="fa-solid fa-eye"></i></button>
+        </div>
+        <span class="error" id="err-pass"></span>
+      </div>
+      <div class="formmm">
+        <label><i class="fa-solid fa-lock"></i> confirm password</label>
+        <div class="eye">
+          <input type="password" id="confirmPassword" placeholder="Repeat your password" required>
+          <button type="button" class="eye2" id="toggleConfirm"><i class="fa-solid fa-eye"></i></button>
+        </div>
+        <span class="error" id="err-confirm"></span>
+      </div>
+    </div>
+
+    <button type="submit" class="submit">
+      <i class="fa-solid fa-paper-plane"></i> create account
+    </button>
+    <div class="tet">already have an account? <a href="login.html">sign in</a></div>
+  </form>
+
+  <footer class="footer">
+    <i class="fa-solid fa-mug-hot"></i> © 2026 Morning Bites - All Rights Reserved
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

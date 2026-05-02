@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Morning Bites || Login</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+  <div class="banner2">
+    <h1><i class="fa-solid fa-lock"></i> login</h1>
+    <p>welcome back to morning bites</p>
+  </div>
+
+  <form class="form" novalidate>
+    <div class="formmm">
+      <label><i class="fa-solid fa-envelope"></i> email</label>
+      <input type="email" placeholder="Enter your email" required>
+      <span class="form-error" id="err-email"></span>
+    </div>
+    <div class="formmm">
+      <label><i class="fa-solid fa-key"></i> password</label>
+      <div class="eye">
+        <input type="password" placeholder="••••••••" minlength="5" maxlength="15" required>
+        <button type="button" class="eye2" id="togglePass"><i class="fa-solid fa-eye"></i></button>
+      </div>
+      <span class="form-error" id="err-pass"></span>
+    </div>
+    <button type="submit" class="submit"><i class="fa-solid fa-paper-plane"></i> sign in</button>
+    <div class="tet">don't have an account? <a href="sign.html">sign up</a></div>
+  </form>
+
+  <footer class="footer"><i class="fa-solid fa-mug-hot"></i> © 2026 Morning Bites - All Rights Reserved</footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

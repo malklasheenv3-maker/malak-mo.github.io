@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Morning Bites || My Profile</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+<div class="fullbody">
+
+  <header class="header">
+    <div class="logo">
+      <span onclick="openMenu()" class="btn1"><i class="fa-solid fa-bars"></i></span>
+      <a href="index.html" class="logolink"><img src="images/logo.jpeg" alt="Morning Bites Logo"></a>
+      <div class="header2">
+        <button class="theme"><i class="fa-solid fa-moon"></i></button>
+      </div>
+    </div>
+  </header>
+
+  <nav class="sidebar" id="lay">
+    <div class="nav">
+      <button class="close" id="btn2"><i class="fa-solid fa-xmark"></i></button>
+      <h4>Morning Bites</h4>
+      <ul class="links">
+        <li><a href="index.html"><i class="fa-solid fa-house"></i> Home</a></li>
+        <li><a href="menu.html"><i class="fa-solid fa-utensils"></i> Menu</a></li>
+        <li><a href="reservation.html"><i class="fa-solid fa-calendar-check"></i> Reservation</a></li>
+        <li><a href="delivery.html"><i class="fa-solid fa-motorcycle"></i> Delivery</a></li>
+        <li><a href="about.html"><i class="fa-solid fa-circle-info"></i> About Us</a></li>
+        <li><a href="offers.html"><i class="fa-solid fa-tag"></i> Offers</a></li>
+        <li><a href="gallery.html"><i class="fa-solid fa-images"></i> Gallery</a></li>
+        <li><a href="contact.html"><i class="fa-solid fa-envelope"></i> Contact Us</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <div class="profile">
+    <div class="pro">
+      <div class="profileimg" id="profileAvatar"><i class="fa-solid fa-user"></i></div>
+      <label class="edit" for="profileAvatarInput"><i class="fa-solid fa-camera"></i></label>
+      <input type="file" id="profileAvatarInput" accept="image/*" hidden>
+    </div>
+    <div class="info">
+      <h1 id="profileName">Good morning!</h1>
+      <p id="profileEmail"><i class="fa-solid fa-envelope"></i> —</p>
+      <p id="profilePhone"><i class="fa-solid fa-phone"></i> —</p>
+      <span class="member-badge"><i class="fa-solid fa-star"></i> member</span>
+    </div>
+  </div>
+
+  <div class="section2">
+    <div class="headerr">
+      <h2><i class="fa-solid fa-pen-to-square"></i> edit profile</h2>
+    </div>
+    <form class="editform" id="profileForm" novalidate>
+      <div class="form2">
+        <div class="formmm">
+          <label><i class="fa-solid fa-user"></i> full name</label>
+          <input type="text" id="editName" placeholder="Your name" required>
+          <span class="form-error" id="p-err-name"></span>
+        </div>
+        <div class="formmm">
+          <label><i class="fa-solid fa-envelope"></i> email</label>
+          <input type="email" id="editEmail" placeholder="Your email" required>
+          <span class="form-error" id="p-err-email"></span>
+        </div>
+        <div class="formmm">
+          <label><i class="fa-solid fa-phone"></i> phone</label>
+          <input type="tel" id="editPhone" placeholder="+20 10X XXX XXXX">
+        </div>
+        <div class="formmm">
+          <label><i class="fa-solid fa-key"></i> new password</label>
+          <div class="eye">
+            <input type="password" id="editPass" placeholder="Leave blank to keep current">
+            <button type="button" class="eye2" id="toggleEditPass"><i class="fa-solid fa-eye"></i></button>
+          </div>
+        </div>
+      </div>
+      <div class="click">
+        <button type="submit" class="submit"><i class="fa-solid fa-floppy-disk"></i> save changes</button>
+        <button type="button" class="logout" id="logoutBtn"><i class="fa-solid fa-right-from-bracket"></i> log out</button>
+      </div>
+    </form>
+  </div>
+
+  <footer class="footer"><i class="fa-solid fa-mug-hot"></i> © 2026 Morning Bites - All Rights Reserved</footer>
+</div>
+
+<div class="toast" id="toast">✓ profile updated successfully</div>
+<script src="script.js"></script>
+</body>
+</html>

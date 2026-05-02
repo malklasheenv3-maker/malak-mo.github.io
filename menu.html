@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Morning Bites || Menu</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>
+    .title2 {
+  font-size: 18px;
+  font-weight: 700;
+  color: #c17b3a;
+  margin: 24px 0 13px;
+  border-left: 4px solid #c17b3a;
+  padding-left: 10px;
+}
+  </style>
+</head>
+<body>
+<div class="fullbody">
+
+  <header class="header">
+    <div class="logo">
+      <span onclick="openMenu()" class="btn1"><i class="fa-solid fa-bars"></i></span>
+      <a href="index.html" class="logolink"><img src="images/logo.jpeg" alt="Morning Bites Logo"></a>
+      <div class="header2">
+        <a href="profile.html" class="prof"><i class="fa-solid fa-user"></i></a>
+        <button class="theme"><i class="fa-solid fa-moon"></i></button>
+      </div>
+    </div>
+  </header>
+
+  <nav class="sidebar" id="lay">
+    <div class="nav">
+      <button class="close" id="btn2"><i class="fa-solid fa-xmark"></i></button>
+      <h4>Explore Morning Bites</h4>
+      <ul class="links">
+        <li><a href="index.html"><i class="fa-solid fa-house"></i> Home</a></li>
+        <li><a href="menu.html"><i class="fa-solid fa-utensils"></i> Menu</a></li>
+        <li><a href="reservation.html"><i class="fa-solid fa-calendar-check"></i> Reservation</a></li>
+        <li><a href="delivery.html"><i class="fa-solid fa-motorcycle"></i> Delivery</a></li>
+        <li><a href="about.html"><i class="fa-solid fa-circle-info"></i> About Us</a></li>
+        <li><a href="offers.html"><i class="fa-solid fa-tag"></i> Offers</a></li>
+        <li><a href="gallery.html"><i class="fa-solid fa-images"></i> Gallery</a></li>
+        <li><a href="contact.html"><i class="fa-solid fa-envelope"></i> Contact Us</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <div class="banner">
+    <h1><i class="fa-solid fa-utensils"></i> Our Menu</h1>
+    <p>Fresh, handcrafted meals made every morning — explore everything we have to offer.</p>
+  </div>
+
+  <div class="menu-search-bar">
+    <i class="fa-solid fa-magnifying-glass"></i>
+    <input type="text" id="menuSearchInput" placeholder="Search for a dish, drink, or ingredient...">
+  </div>
+
+  <p id="searchResultsTitle" style="display:none; font-size:15px; font-weight:600; color:#c17b3a; margin-bottom:13px;"></p>
+
+  <section class="one">
+    <h2 class="title2"><i class="fa-solid fa-bread-slice"></i> Breakfast &amp; Bakery</h2>
+
+    <h3 class="subsection-title"><i class="fa-solid fa-cookie-bite"></i> Fresh Bakery</h3>
+    <div class="menu">
+      <div class="croisants">
+        <img class="img" src="images/plain.jpg" alt="Plain Croissant">
+        <p class="ingredients">Fresh buttery croissant, flaky on the outside and soft on the inside</p>
+        <h4>Croissant</h4>
+        <span class="price">45 EGP</span>
+        <button class="orderbtn core-order"><i class="fa-solid fa-cart-plus"></i> Order Now</button>
+      </div>
+      <div class="croisants">
+        <img class="img" src="images/cheese (2).jpg" alt="Cheese Croissant">
+        <p class="ingredients">Buttery croissant filled with cheese and turkey slices</p>
+        <h4>Cheese Croissant</h4>
+        <span class="price">100 EGP</span>
+        <button class="orderbtn core-order"><i class="fa-solid fa-cart-plus"></i> Order Now</button>
+      </div>
+      <div class="croisants">
+        <img class="img" src="images/zaatar.jpg" alt="Zaatar Croissant">
+        <p class="ingredients">Mini croissant filled with cheese and zaatar</p>
+        <h4>Zaatar Croissant</h4>
+        <span class="price">90 EGP</span>
+        <button class="orderbtn core-order"><i class="fa-solid fa-cart-plus"></i> Order Now</button>
+      </div>
+      <div class="croisants">
+        <img class="img" src="images/mini.jpg" alt="Mini Pizza">
+        <p class="ingredients">Mini Pizza topped with cheese and tomato sauce</p>
+        <h4>Mini Pizza</h4>
+        <span class="price">60 EGP</span>
+        <button class="orderbtn core-order"><i class="fa-solid fa-cart-plus"></i> Order Now</button>
+      </div>
+      <div class="croisants">
+        <img class="img" src="images/toast.jpg" alt="Toast">
+        <p class="ingredients">Toasted bread served with jam and butter</p>
+        <h4>Toast</h4>
+        <span class="price">80 EGP</span>
+        <button class="orderbtn core-order"><i class="fa-solid fa-cart-plus"></i> Order Now</button>
+      </div>
+    </div>
+
+    <h3 class="subsection-title"><i class="fa-solid fa-sandwich"></i> Breakfast Sandwiches</h3>
+    <div class="menu">
+      <div class="croisants">
+        <img class="img" src="images/egg.jpg" alt="Egg & Cheese Sandwich">
+        <p class="ingredients">Toasted sandwich filled with egg and cheese</p>
+        <h4>Egg &amp; Cheese Sandwich</h4>
+        <span class="price">45 EGP</span>
+        <button class="orderbtn core-order"><i class="fa-solid fa-cart-plus"></i> Order Now</button>
+      </div>
+      <div class="croisants">
+        <img class="img" src="images/pastrami.jpg" alt="Egg & Pastrami Sandwich">
+        <p class="ingredients">Toasted sandwich filled with egg and pastrami</p>
+        <h4>Egg &amp; Pastrami Sandwich</h4>
+        <span class="price">90 EGP</span>
+        <button class="orderbtn core-order"><i class="fa-solid fa-cart-plus"></i> Order Now</button>
+      </div>
+      <div class="croisants">
+        <img class="img" src="images/rumi.jpg" alt="Rumi Cheese Sandwich">
+        <p class="ingredients">Toasted sandwich filled with melted rumi cheese</p>
+        <h4>Rumi Cheese Sandwich</h4>
+        <span class="price">50 EGP</span>
+        <button class="orderbtn core-order"><i class="fa-solid fa-cart-plus"></i> Order Now</button>
+      </div>
+      <div class="croisants">
+        <img class="img" src="images/smoked.jpg" alt="Smoked Turkey Sandwich">
+        <p class="ingredients">Toasted sandwich filled with smoked turkey slices</p>
+        <h4>Smoked Turkey Sandwich</h4>
+        <span class="price">95 EGP</span>
+        <button class="orderbtn core-order"><i class="fa-solid fa-cart-plus"></i> Order Now</button>
+      </div>
+      <div class="croisants">
+        <img class="img" src="images/tuna.jpg" alt="Tuna Cheese Sandwich">
+        <p class="ingredients">Toasted sandwich filled with cheese and tuna</p>
+        <h4>Tuna Cheese Sandwich</h4>
+        <span class="price">100 EGP</span>
+        <button class="orderbtn core-order"><i class="fa-solid fa-cart-plus"></i> Order Now</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="two">
+    <h2 class="title2"><i class="fa-solid fa-glass-water"></i> Drinks &amp; Sweets</h2>
+
+    <h3 class="subsection-title"><i class="fa-solid fa-mug-hot"></i> Drinks</h3>
+    <div class="menu">
+      <div class="croisants">
+        <img class="img" src="images/LATTE.jpeg" alt="Coffee Latte">
+        <p class="ingredients">Espresso with milk and foam</p>
+        <h4>Coffee Latte</h4>
+        <span class="price">55 EGP</span>
+        <button class="orderbtn core-order"><i class="fa-solid fa-cart-plus"></i> Order Now</button>
+      </div>
+      <div class="croisants">
+        <img class="img" src="images/coffe.jpg" alt="Black Coffee">
+        <p class="ingredients">Brewed coffee, sugar optional</p>
+        <h4>Black Coffee</h4>
+        <span class="price">30 EGP</span>
+        <button class="orderbtn core-order"><i class="fa-solid fa-cart-plus"></i> Order Now</button>
+      </div>
+      <div class="croisants">
+        <img class="img" src="images/Hot Chocolate .jpg" alt="Hot Chocolate">
+        <p class="ingredients">Milk, cocoa powder, sugar</p>
+        <h4>Hot Chocolate</h4>
+        <span class="price">90 EGP</span>
+        <button class="orderbtn core-order"><i class="fa-solid fa-cart-plus"></i> Order Now</button>
+      </div>
+      <div class="croisants">
+        <img class="img" src="images/ice mocha.jpg" alt="Iced Mocha">
+        <p class="ingredients">Espresso, milk, chocolate syrup, ice</p>
+        <h4>Iced Mocha</h4>
+        <span class="price">70 EGP</span>
+        <button class="orderbtn core-order"><i class="fa-solid fa-cart-plus"></i> Order Now</button>
+      </div>
+      <div class="croisants">
+        <img class="img" src="images/Orange juice.jpg" alt="Fresh Orange Juice">
+        <p class="ingredients">Freshly squeezed orange juice</p>
+        <h4>Fresh Orange Juice</h4>
+        <span class="price">40 EGP</span>
+        <button class="orderbtn core-order"><i class="fa-solid fa-cart-plus"></i> Order Now</button>
+      </div>
+    </div>
+
+    <h3 class="subsection-title"><i class="fa-solid fa-cake-candles"></i> Sweets</h3>
+    <div class="menu">
+      <div class="croisants">
+        <img class="img" src="images/WAFFLES.jpeg" alt="Waffles">
+        <p class="ingredients">Honey waffles topped with fresh mixed fruits</p>
+        <h4>Waffles</h4>
+        <span class="price">75 EGP</span>
+        <button class="orderbtn core-order"><i class="fa-solid fa-cart-plus"></i> Order Now</button>
+      </div>
+      <div class="croisants">
+        <img class="img" src="images/pancake.jpg" alt="Pancakes">
+        <p class="ingredients">Soft pancakes served with syrup and fruits</p>
+        <h4>Pancakes</h4>
+        <span class="price">65 EGP</span>
+        <button class="orderbtn core-order"><i class="fa-solid fa-cart-plus"></i> Order Now</button>
+      </div>
+      <div class="croisants">
+        <img class="img" src="images/dounts.jpg" alt="Chocolate Donut">
+        <p class="ingredients">Soft donut topped with rich chocolate glaze</p>
+        <h4>Chocolate Donut</h4>
+        <span class="price">50 EGP</span>
+        <button class="orderbtn core-order"><i class="fa-solid fa-cart-plus"></i> Order Now</button>
+      </div>
+      <div class="croisants">
+        <img class="img" src="images/cookies.jpg" alt="Cookies">
+        <p class="ingredients">Fresh baked cookies with a soft center</p>
+        <h4>Cookies</h4>
+        <span class="price">90 EGP</span>
+        <button class="orderbtn core-order"><i class="fa-solid fa-cart-plus"></i> Order Now</button>
+      </div>
+      <div class="croisants">
+        <img class="img" src="images/choolate croissant.jpg" alt="Chocolate Croissant">
+        <p class="ingredients">Buttery croissant filled with rich chocolate</p>
+        <h4>Chocolate Croissant</h4>
+        <span class="price">55 EGP</span>
+        <button class="orderbtn core-order"><i class="fa-solid fa-cart-plus"></i> Order Now</button>
+      </div>
+    </div>
+
+    <h3 class="subsection-title"><i class="fa-solid fa-leaf"></i> Salads</h3>
+    <div class="menu">
+      <div class="croisants">
+        <img class="img" src="images/Tuna Salad .jpg" alt="Tuna Salad">
+        <p class="ingredients">Tuna, lettuce, cucumber, tomatoes, corn, lemon &amp; olive oil dressing</p>
+        <h4>Tuna Salad</h4>
+        <span class="price">75 EGP</span>
+        <button class="orderbtn core-order"><i class="fa-solid fa-cart-plus"></i> Order Now</button>
+      </div>
+      <div class="croisants">
+        <img class="img" src="images/paste.jpg" alt="Pasta Salad">
+        <p class="ingredients">Pasta, bell peppers, tomatoes, olive oil. <strong>Chicken or tuna can be added.</strong></p>
+        <h4>Pasta Salad</h4>
+        <span class="price">65 EGP</span>
+        <button class="orderbtn core-order"><i class="fa-solid fa-cart-plus"></i> Order Now</button>
+      </div>
+      <div class="croisants">
+        <img class="img" src="images/Garden Salad.jpg" alt="Green Salad">
+        <p class="ingredients">Lettuce, cucumber, tomatoes, carrots with lemon and olive oil dressing</p>
+        <h4>Green Salad</h4>
+        <span class="price">50 EGP</span>
+        <button class="orderbtn core-order"><i class="fa-solid fa-cart-plus"></i> Order Now</button>
+      </div>
+      <div class="croisants">
+        <img class="img" src="images/Fresh Avocado  Salad .jpg" alt="Avocado Salad">
+        <p class="ingredients">Avocado with lettuce, cucumber, tomatoes. <strong>Optional: feta cheese, chicken, or tuna.</strong></p>
+        <h4>Avocado Salad</h4>
+        <span class="price">100 EGP</span>
+        <button class="orderbtn core-order"><i class="fa-solid fa-cart-plus"></i> Order Now</button>
+      </div>
+      <div class="croisants">
+        <img class="img" src="images/fruit salad.jpg" alt="Fruit Salad">
+        <p class="ingredients">A mix of fresh seasonal fruits. <strong>Ingredients can be added or removed upon request.</strong></p>
+        <h4>Fruit Salad</h4>
+        <span class="price">70 EGP</span>
+        <button class="orderbtn core-order"><i class="fa-solid fa-cart-plus"></i> Order Now</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="price-table-section" style="margin:40px 0 16px;">
+    <h2 class="title2"><i class="fa-solid fa-table-list"></i> Price Summary</h2>
+    <div style="overflow-x:auto;">
+      <table class="menu-price-table">
+        <thead>
+          <tr>
+            <th><i class="fa-solid fa-layer-group"></i> Category</th>
+            <th><i class="fa-solid fa-fork-knife"></i> Item</th>
+            <th><i class="fa-solid fa-tag"></i> Price (EGP)</th>
+            <th><i class="fa-solid fa-circle-check"></i> Available</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td rowspan="5">🥐 Bakery</td><td>Croissant</td><td>45</td><td>✅ Daily</td></tr>
+          <tr><td>Cheese Croissant</td><td>100</td><td>✅ Daily</td></tr>
+          <tr><td>Zaatar Croissant</td><td>90</td><td>✅ Daily</td></tr>
+          <tr><td>Mini Pizza</td><td>60</td><td>✅ Daily</td></tr>
+          <tr><td>Toast</td><td>80</td><td>✅ Daily</td></tr>
+          <tr><td rowspan="5">🥪 Sandwiches</td><td>Egg &amp; Cheese</td><td>45</td><td>✅ Daily</td></tr>
+          <tr><td>Egg &amp; Pastrami</td><td>90</td><td>✅ Daily</td></tr>
+          <tr><td>Rumi Cheese</td><td>50</td><td>✅ Daily</td></tr>
+          <tr><td>Smoked Turkey</td><td>95</td><td>✅ Daily</td></tr>
+          <tr><td>Tuna Cheese</td><td>100</td><td>✅ Daily</td></tr>
+          <tr><td rowspan="5">☕ Drinks</td><td>Coffee Latte</td><td>55</td><td>✅ Daily</td></tr>
+          <tr><td>Black Coffee</td><td>30</td><td>✅ Daily</td></tr>
+          <tr><td>Hot Chocolate</td><td>90</td><td>✅ Daily</td></tr>
+          <tr><td>Iced Mocha</td><td>70</td><td>✅ Daily</td></tr>
+          <tr><td>Fresh Orange Juice</td><td>40</td><td>✅ Daily</td></tr>
+          <tr><td rowspan="5">🍰 Sweets</td><td>Waffles</td><td>75</td><td>✅ Daily</td></tr>
+          <tr><td>Pancakes</td><td>65</td><td>✅ Daily</td></tr>
+          <tr><td>Chocolate Donut</td><td>50</td><td>✅ Daily</td></tr>
+          <tr><td>Cookies</td><td>90</td><td>✅ Daily</td></tr>
+          <tr><td>Chocolate Croissant</td><td>55</td><td>✅ Daily</td></tr>
+          <tr><td rowspan="5">🥗salad</td><td>tuna salad</td><td>75</td><td>✅ Daily</td></tr>
+          <tr><td>pasta salad</td><td>65</td><td>✅ Daily</td></tr>
+          <tr><td>green salad</td><td>50</td><td>✅ Daily</td></tr>
+          <tr><td>Avocado</td><td>100</td><td>✅ Daily</td></tr>
+          <tr><td>fruit salad</td><td>70</td><td>✅ Daily</td></tr>
+        </tbody>
+        <tfoot>
+          <tr>
+            <td colspan="2"><i class="fa-solid fa-clock"></i> <strong>Opening Hours</strong></td>
+            <td colspan="2"><strong>Daily · 8:00 AM – 8:00 PM</strong></td>
+          </tr>
+        </tfoot>
+      </table>
+    </div>
+  </section>
+
+  <footer class="footer"><i class="fa-solid fa-mug-hot"></i> © 2026 Morning Bites - All Rights Reserved</footer>
+</div>
+<script src="script.js"></script>
+</body>
+</html>

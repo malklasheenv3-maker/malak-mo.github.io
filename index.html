@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Morning Bites || Home</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>
+    .btn3 {
+       display: flex; 
+       gap: 16px;
+        flex-wrap: wrap;
+         margin-bottom: 40px; 
+         justify-content: center; }
+  </style>
+</head>
+<body>
+<div class="fullbody">
+
+  <header class="header">
+    <div class="logo">
+      <span onclick="openMenu()" class="btn1"><i class="fa-solid fa-bars"></i></span>
+      <a href="index.html" class="logolink"><img src="images/logo.jpeg" alt="Morning Bites Logo"></a>
+      <div class="header2">
+        <a href="profile.html" class="prof"><i class="fa-solid fa-user"></i></a>
+        <button class="theme"><i class="fa-solid fa-moon"></i></button>
+      </div>
+    </div>
+  </header>
+
+  <nav class="sidebar" id="lay">
+    <div class="nav">
+      <button class="close" id="btn2"><i class="fa-solid fa-xmark"></i></button>
+      <h4>Explore Morning Bites</h4>
+      <ul class="links">
+        <li><a href="index.html"><i class="fa-solid fa-house"></i> Home</a></li>
+        <li><a href="menu.html"><i class="fa-solid fa-utensils"></i> Menu</a></li>
+        <li><a href="reservation.html"><i class="fa-solid fa-calendar-check"></i> Reservation</a></li>
+        <li><a href="delivery.html"><i class="fa-solid fa-motorcycle"></i> Delivery</a></li>
+        <li><a href="about.html"><i class="fa-solid fa-circle-info"></i> About Us</a></li>
+        <li><a href="offers.html"><i class="fa-solid fa-tag"></i> Offers</a></li>
+        <li><a href="gallery.html"><i class="fa-solid fa-images"></i> Gallery</a></li>
+        <li><a href="contact.html"><i class="fa-solid fa-envelope"></i> Contact Us</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main>
+    <section class="bannertext">
+      <div>
+        <h1><i class="fa-solid fa-sun" style="color:#c17b3a;"></i> Fresh Breakfast Every Morning</h1>
+        <p><em>Start your day with delicious meals</em></p>
+        <a href="delivery.html"><button class="order-now-btn"><i class="fa-solid fa-bag-shopping"></i> Order Now</button></a>
+      </div>
+      <img src="images/breakfast.jpg" alt="Breakfast" class="bannerimg" style="max-width:400px; border-radius:28px; object-fit:cover;">
+    </section>
+
+    <section class="j">
+      <h2><i class="fa-solid fa-star" style="color:#c17b3a;"></i> The dishes we specialize in</h2>
+      <div class="cards">
+        <div class="card">
+          <img class="img" src="images/pancake.jpg" alt="Pancakes">
+          <p>Pancakes 🥞</p>
+          <span class="price"><i class="fa-solid fa-fire"></i> Only 65 EGP</span>
+          <button class="orderbtn core-order"><i class="fa-solid fa-cart-plus"></i> Order Now</button>
+        </div>
+        <div class="card">
+          <img class="img" src="images/plain.jpg" alt="Croissant">
+          <p>Croissant 🥐</p>
+          <span class="price"><i class="fa-solid fa-bolt"></i> 45 EGP</span>
+          <button class="orderbtn core-order"><i class="fa-solid fa-cart-plus"></i> Order Now</button>
+        </div>
+        <div class="card">
+          <img class="img" src="images/WAFFLES.jpeg" alt="Waffle">
+          <p>Waffle 🧇</p>
+          <span class="price"><i class="fa-solid fa-fire"></i> 70 EGP</span>
+          <button class="orderbtn core-order"><i class="fa-solid fa-cart-plus"></i> Order Now</button>
+        </div>
+        <div class="card">
+          <img class="img" src="images/LATTE.jpeg" alt="Latte">
+          <p>Latte ☕</p>
+          <span class="price"><i class="fa-solid fa-mug-hot"></i> 55 EGP</span>
+          <button class="orderbtn core-order"><i class="fa-solid fa-cart-plus"></i> Order Now</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="btn3">
+      <a href="menu.html"><button class="btn"><i class="fa-solid fa-book-open"></i> View Menu</button></a>
+      <a href="reservation.html"><button class="btn"><i class="fa-solid fa-calendar-check"></i> Reserve Table</button></a>
+      <a href="delivery.html"><button class="btn"><i class="fa-solid fa-motorcycle"></i> Order Delivery</button></a>
+    </section>
+  </main>
+
+  <footer class="footer"><i class="fa-solid fa-mug-hot"></i> © 2026 Morning Bites - All Rights Reserved</footer>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
